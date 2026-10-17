@@ -1,3 +1,29 @@
 # Ignore all build output
 /target/
 .idea/
+
+# --- safety ignores (build output, deps, secrets, large files) ---
+node_modules/
+target/
+build/
+dist/
+.gradle/
+.next/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.p12
+*.jks
+*.log
+.DS_Store
+.idea/shelf/
